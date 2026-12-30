@@ -1,0 +1,6 @@
+{
+  "name": "TEGAS GADGETS – Smartphones, Laptops & Accessories",
+  "description": "Shop genuine smartphones, laptops, tablets, smartwatches and mobile accessories at TEGAS GADGETS, No. 10 Pepple Street, Suite C4, Goodness Plaza, Ikeja, Lagos State.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
